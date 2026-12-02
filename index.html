@@ -1,0 +1,1331 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>87影院_在线观看电视剧电影网_高清正版影视平台</title>
+<meta name="description" content="87影院官方网站，专注在线观看电视剧电影的影视平台，聚合高清正版剧集与电影内容，以创作者社区与企业级内容生态，为用户提供值得信赖的观影体验。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111a2b'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%2340e0d0'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f2f5fa;
+  --surface:#ffffff;
+  --ink:#121a29;
+  --ink-soft:#3d4a61;
+  --muted:#6b7890;
+  --line:#dbe3ef;
+  --blue:#1d4ed8;
+  --blue-deep:#0f2a6b;
+  --cyan:#0bb5c9;
+  --accent:#12b886;
+  --danger:#e5484d;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(18,26,41,.08);
+  --shadow-hover:0 18px 44px rgba(18,26,41,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.7;
+  font-size:16px;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{margin:0;line-height:1.3}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+
+.wrap{width:min(var(--max),calc(100% - 40px));margin:0 auto}
+
+/* ==== 吸顶区 ==== */
+.sticky-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.notice-bar{
+  background:linear-gradient(90deg,#0f2a6b,#1d4ed8 55%,#0bb5c9);
+  color:#eaf2ff;
+  font-size:13px;
+  letter-spacing:.2px;
+}
+.notice-bar .wrap{
+  display:flex;align-items:center;gap:14px;
+  padding:7px 0;
+  overflow:hidden;
+}
+.notice-tag{
+  flex:0 0 auto;
+  background:#ffd76e;color:#4a3200;
+  font-weight:700;font-size:12px;
+  padding:1px 9px;border-radius:999px;
+}
+.notice-track{position:relative;flex:1;min-width:0;height:22px;overflow:hidden}
+.notice-track li{
+  position:absolute;inset:0;
+  display:flex;align-items:center;gap:8px;
+  opacity:0;transform:translateY(10px);
+  transition:opacity .45s ease,transform .45s ease;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.notice-track li.on{opacity:1;transform:translateY(0)}
+.notice-track b{color:#ffe9a8;font-weight:600}
+.notice-more{flex:0 0 auto;color:#d9ecff;font-size:12px;border:1px solid rgba(217,236,255,.45);border-radius:999px;padding:1px 10px}
+
+.head-main{
+  display:flex;align-items:center;gap:20px;
+  padding:12px 0;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand-mark{
+  width:42px;height:42px;border-radius:13px;
+  background:linear-gradient(140deg,#0f2a6b,#1d4ed8 60%,#0bb5c9);
+  display:grid;place-items:center;
+  box-shadow:0 6px 16px rgba(29,78,216,.32);
+}
+.brand-mark svg{width:20px;height:20px}
+.brand-txt strong{display:block;font-size:19px;letter-spacing:.5px}
+.brand-txt span{display:block;font-size:11px;color:var(--muted);letter-spacing:2px}
+.nav{display:flex;align-items:center;gap:4px;flex:1;min-width:0;flex-wrap:wrap}
+.nav a{
+  font-size:14.5px;color:var(--ink-soft);
+  padding:7px 12px;border-radius:10px;
+  transition:background .2s,color .2s;
+  white-space:nowrap;
+}
+.nav a:hover,.nav a.active{background:#e8eefc;color:var(--blue)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  border:1px solid var(--line);border-radius:999px;
+  padding:5px 6px 5px 13px;background:#f7f9fd;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(11,181,201,.15)}
+.search-box input{
+  border:0;background:transparent;outline:none;
+  font-size:13.5px;width:150px;color:var(--ink);
+}
+.search-box button{
+  border:0;border-radius:999px;padding:5px 12px;
+  background:var(--blue);color:#fff;font-size:13px;
+}
+.search-box button:hover{background:var(--blue-deep)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  border:1px solid transparent;border-radius:999px;
+  padding:9px 20px;font-size:14.5px;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(29,78,216,.3)}
+.btn-primary:hover{background:var(--blue-deep);box-shadow:0 12px 26px rgba(29,78,216,.36)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-soft)}
+.btn-ghost:hover{border-color:var(--cyan);color:var(--blue)}
+.btn-soft{background:#e8eefc;color:var(--blue)}
+.btn-soft:hover{background:#d7e2fb}
+.menu-toggle{
+  display:none;width:42px;height:42px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  align-items:center;justify-content:center;
+}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.menu-toggle span::before,.menu-toggle span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);
+}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+.mobile-panel{display:none;border-top:1px solid var(--line);padding:10px 0 16px}
+.mobile-panel.open{display:block}
+.mobile-panel a{display:block;padding:11px 4px;font-size:15px;color:var(--ink-soft);border-bottom:1px dashed var(--line)}
+.mobile-panel .search-box{margin-top:12px}
+.mobile-panel .search-box input{width:100%}
+
+/* 锚点偏移 */
+section[id],div[id]{scroll-margin-top:132px}
+
+/* ==== 首屏 ==== */
+.hero{padding:34px 0 10px}
+.hero-grid{
+  display:grid;grid-template-columns:5fr 5fr;gap:34px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;font-weight:700;letter-spacing:1.4px;
+  color:var(--blue);background:#e8eefc;
+  padding:5px 13px;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(30px,4.2vw,50px);
+  letter-spacing:-.5px;margin:16px 0 14px;
+  background:linear-gradient(120deg,#0f2a6b,#1d4ed8 58%,#0bb5c9);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{color:var(--ink-soft);font-size:16.5px;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 26px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
+  border-top:1px solid var(--line);padding-top:20px;
+}
+.stat b{font-size:24px;font-weight:800;color:var(--blue-deep);letter-spacing:-.5px}
+.stat b em{font-style:normal;color:var(--cyan);font-size:14px;margin-left:2px}
+.stat span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.hero-visual{position:relative}
+.hero-frame{
+  border-radius:22px;overflow:hidden;
+  box-shadow:0 24px 60px rgba(15,42,107,.22);
+  border:1px solid #cbd8ee;
+  background:#0f2a6b;
+}
+.hero-frame img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;
+  background:rgba(10,18,32,.72);
+  backdrop-filter:blur(8px);
+  color:#fff;border-radius:14px;padding:10px 14px;
+  font-size:12.5px;line-height:1.45;max-width:80%;
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-badge b{display:block;font-size:13.5px;margin-bottom:2px}
+.hero-chip{
+  position:absolute;right:-8px;top:-8px;
+  background:#ffd76e;color:#4a3200;font-weight:800;font-size:12.5px;
+  padding:7px 14px;border-radius:999px;
+  box-shadow:0 10px 22px rgba(9,17,32,.2);
+}
+
+/* ==== 通用 section ==== */
+.section{padding:44px 0}
+.sec-head{
+  display:flex;align-items:flex-end;justify-content:space-between;
+  gap:20px;flex-wrap:wrap;margin-bottom:24px;
+}
+.sec-head .kicker{font-size:12.5px;font-weight:800;letter-spacing:2px;color:var(--cyan);text-transform:uppercase}
+.sec-head h2{font-size:clamp(23px,2.6vw,31px);margin-top:6px;letter-spacing:-.3px}
+.sec-head p{color:var(--muted);font-size:14.5px;max-width:44em;margin-top:6px}
+.sec-link{font-size:14px;font-weight:600;color:var(--blue);white-space:nowrap}
+.sec-link:hover{text-decoration:underline}
+
+/* 焦点区 */
+.focus-grid{display:grid;grid-template-columns:6fr 4fr;gap:24px}
+.focus-main{
+  background:var(--surface);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  display:flex;flex-direction:column;
+  transition:box-shadow .25s,transform .25s;
+}
+.focus-main:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.focus-main .cover{position:relative}
+.focus-main .cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.play-dot{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:62px;height:62px;border-radius:50%;
+  background:rgba(255,255,255,.9);display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(9,17,32,.3);
+}
+.play-dot svg{width:22px;height:22px;margin-left:4px}
+.focus-main .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px}
+.tag-row{display:flex;flex-wrap:wrap;gap:7px}
+.tag{
+  font-size:11.5px;font-weight:700;color:var(--blue);
+  background:#e8eefc;padding:3px 10px;border-radius:999px;
+}
+.tag.alt{color:#0a7f67;background:#dff6ef}
+.tag.warm{color:#8a5a00;background:#fff0cc}
+.focus-main h3{font-size:21px}
+.focus-main .desc{font-size:14px;color:var(--ink-soft)}
+.meta-row{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--muted)}
+.meta-row b{color:var(--ink-soft);font-weight:600}
+.focus-side{display:grid;gap:14px;align-content:start}
+.mini-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:14px 16px;display:flex;gap:13px;align-items:flex-start;
+  transition:border-color .2s,transform .2s,box-shadow .2s;
+}
+.mini-card:hover{border-color:#b9cdf0;transform:translateX(3px);box-shadow:var(--shadow)}
+.mini-idx{
+  flex:0 0 auto;width:30px;height:30px;border-radius:9px;
+  display:grid;place-items:center;font-weight:800;font-size:13px;
+  background:#e8eefc;color:var(--blue);
+}
+.mini-idx.n2{background:#dff6ef;color:#0a7f67}
+.mini-idx.n3{background:#fff0cc;color:#8a5a00}
+.mini-idx.n4{background:#ffe4e6;color:#b4232a}
+.mini-card h4{font-size:15px;margin-bottom:3px}
+.mini-card p{font-size:12.5px;color:var(--muted)}
+
+/* 视频列表区 */
+.video-list{display:grid;gap:14px}
+.v-item{
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;
+  padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;
+  align-items:center;transition:border-color .2s,box-shadow .2s;
+}
+.v-item:hover{border-color:#b9cdf0;box-shadow:var(--shadow)}
+.v-item h3{font-size:16.5px;margin-bottom:5px}
+.v-item .v-desc{font-size:13px;color:var(--muted);margin-bottom:8px}
+.v-stats{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted)}
+.v-stats span{display:inline-flex;align-items:center;gap:4px}
+.v-ops{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:6px 12px;font-size:12.5px;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:5px;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--cyan);color:var(--blue);background:#f2fbfd}
+.icon-btn.liked{background:#e8f7f3;border-color:#9fe0cf;color:#0a7f67}
+.icon-btn.saved{background:#fff0f1;border-color:#f3c0c3;color:#b4232a}
+.icon-btn svg{width:14px;height:14px}
+.v-thumb{width:112px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;flex:0 0 auto;border:1px solid var(--line)}
+.v-thumb img{width:100%;height:100%;object-fit:cover}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.topic-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.topic-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.topic-card .tb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.topic-card h3{font-size:17px}
+.topic-card p{font-size:13px;color:var(--muted)}
+.topic-items{font-size:12.5px;color:var(--ink-soft);display:grid;gap:5px;margin-top:2px}
+.topic-items li{display:flex;gap:7px}
+.topic-items li::before{content:"›";color:var(--cyan);font-weight:800}
+.topic-status{
+  margin-top:auto;font-size:11.5px;font-weight:700;color:#0a7f67;
+  background:#dff6ef;border-radius:999px;padding:3px 10px;align-self:flex-start;
+}
+
+/* 关键词解析 */
+.parse{
+  background:linear-gradient(180deg,#ffffff,#f6f9fe 60%,#eef4fd);
+  border:1px solid var(--line);border-radius:24px;padding:34px clamp(20px,4vw,44px);
+  box-shadow:var(--shadow);
+}
+.parse h2{font-size:clamp(23px,2.6vw,30px);margin-bottom:8px}
+.parse .sub{color:var(--muted);font-size:14.5px;margin-bottom:22px}
+.parse-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 30px}
+.parse-block h3{
+  font-size:17px;margin-bottom:8px;display:flex;align-items:center;gap:9px;
+}
+.parse-block h3::before{
+  content:"";width:9px;height:9px;border-radius:3px;
+  background:linear-gradient(140deg,var(--blue),var(--cyan));flex:0 0 auto;
+}
+.parse-block p{font-size:14.5px;color:var(--ink-soft);margin-bottom:10px}
+.parse-note{
+  margin-top:24px;padding-top:18px;border-top:1px dashed var(--line);
+  font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+}
+
+/* 作者双列 */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;display:flex;gap:16px;align-items:flex-start;
+  transition:box-shadow .22s,transform .22s;
+}
+.author-card:hover{box-shadow:var(--shadow-hover);transform:translateY(-2px)}
+.avatar{
+  flex:0 0 auto;width:56px;height:56px;border-radius:50%;
+  display:grid;place-items:center;font-size:20px;font-weight:800;color:#fff;
+  letter-spacing:0;
+}
+.av1{background:linear-gradient(140deg,#1d4ed8,#0bb5c9)}
+.av2{background:linear-gradient(140deg,#e5484d,#f59f00)}
+.av3{background:linear-gradient(140deg,#0a7f67,#12b886)}
+.av4{background:linear-gradient(140deg,#6741d9,#b197fc)}
+.av5{background:linear-gradient(140deg,#0f2a6b,#3b6fe0)}
+.av6{background:linear-gradient(140deg,#c92a2a,#ff8787)}
+.author-card h3{font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-field{font-size:12px;color:var(--blue);background:#e8eefc;padding:2px 9px;border-radius:999px;font-weight:700}
+.author-card p{font-size:13px;color:var(--ink-soft);margin-top:7px}
+.author-nums{display:flex;gap:16px;margin-top:9px;font-size:12px;color:var(--muted)}
+.author-nums b{color:var(--ink);font-weight:700}
+
+/* 评价 */
+.review-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.review{
+  background:var(--surface);border:1px solid var(--line);border-radius:16px;
+  padding:17px 19px;display:flex;flex-direction:column;gap:9px;
+}
+.review .who{display:flex;align-items:center;gap:10px}
+.review .who .avatar{width:36px;height:36px;font-size:14px}
+.review .who strong{font-size:13.5px;display:block}
+.review .who span{font-size:11.5px;color:var(--muted)}
+.stars{color:#f59f00;font-size:12.5px;letter-spacing:1px}
+.review p{font-size:13.5px;color:var(--ink-soft)}
+.review .stamp{font-size:11.5px;color:var(--muted);margin-top:auto}
+
+/* 数据 / 动态 / FAQ 辅助 */
+.aux-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.panel{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px;box-shadow:var(--shadow);
+}
+.panel h3{font-size:18px;margin-bottom:14px;display:flex;align-items:center;gap:9px}
+.panel h3::before{content:"";width:10px;height:10px;border-radius:50%;background:linear-gradient(140deg,var(--blue),var(--cyan))}
+.news-list{display:grid;gap:12px}
+.news-list li{display:flex;gap:12px;font-size:13.5px;color:var(--ink-soft);padding-bottom:12px;border-bottom:1px dashed var(--line)}
+.news-list li:last-child{border-bottom:0;padding-bottom:0}
+.news-list time{flex:0 0 auto;font-size:12px;color:var(--cyan);font-weight:700}
+.news-list b{color:var(--ink);font-weight:600}
+details{border:1px solid var(--line);border-radius:12px;background:#fbfdff;padding:0 16px;margin-bottom:10px}
+details[open]{background:#f2f7ff;border-color:#c8daf7}
+summary{
+  cursor:pointer;padding:13px 0;font-size:14px;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--blue);font-weight:800;font-size:17px}
+details[open] summary::after{content:"−"}
+details p{font-size:13.5px;color:var(--ink-soft);padding-bottom:14px}
+.brands{display:flex;flex-wrap:wrap;gap:10px}
+.brand-pill{
+  font-size:12.5px;font-weight:600;color:var(--ink-soft);
+  background:#f2f6fd;border:1px solid var(--line);border-radius:999px;padding:7px 15px;
+}
+.rank-list{display:grid;gap:10px}
+.rank-list li{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:11px;align-items:center;font-size:13.5px}
+.rank-no{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:12px;font-weight:800;background:#eef3fc;color:var(--blue)}
+.rank-no.top{background:linear-gradient(140deg,#ffd76e,#f59f00);color:#4a3200}
+.rank-list small{font-size:11.5px;color:var(--muted)}
+
+/* 页脚 */
+footer{
+  margin-top:20px;background:#0d1729;color:#b9c6dd;padding:44px 0 0;
+}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:30px;padding-bottom:32px}
+footer h4{color:#fff;font-size:15px;margin-bottom:13px}
+footer p,footer a,footer li{font-size:13px;color:#93a4c2;line-height:1.9}
+footer a:hover{color:#7fe3ef}
+.foot-brand .brand-txt strong{color:#fff}
+.foot-brand .brand-txt span{color:#7d8dab}
+.foot-brand p{margin-top:12px;max-width:28em}
+.foot-bottom{
+  border-top:1px solid #1e2c47;padding:16px 0 22px;
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;
+  font-size:12.5px;color:#7285a5;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#0d1729;color:#e8f6ff;font-size:13.5px;
+  padding:11px 20px;border-radius:999px;box-shadow:0 14px 36px rgba(9,17,32,.36);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:200;
+  border:1px solid rgba(127,227,239,.3);
+}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,17,32,.55);backdrop-filter:blur(3px);
+  z-index:180;display:none;align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.on{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;
+  padding:26px;box-shadow:0 30px 80px rgba(9,17,32,.4);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{font-size:19px;margin-bottom:8px}
+.modal p{font-size:13.5px;color:var(--ink-soft);margin-bottom:16px}
+.modal label{display:block;font-size:12.5px;font-weight:700;color:var(--ink-soft);margin:12px 0 6px}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:12px;
+  padding:10px 13px;font-size:14px;font-family:inherit;outline:none;background:#fbfdff;color:var(--ink);
+}
+.modal textarea{min-height:88px;resize:vertical}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(11,181,201,.14)}
+.modal-ops{display:flex;gap:10px;justify-content:flex-end;margin-top:20px}
+.back-top{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--blue);
+  display:grid;place-items:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.back-top.on{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+.search-tip{font-size:12.5px;color:var(--cyan);margin-top:8px;min-height:18px}
+
+/* 响应式 */
+@media (max-width:1000px){
+  .nav{display:none}
+  .menu-toggle{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:24px}
+  .focus-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .wrap{width:calc(100% - 28px)}
+  .head-main{flex-wrap:wrap}
+  .head-tools .search-box{display:none}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .parse-grid{grid-template-columns:1fr}
+  .author-grid{grid-template-columns:1fr}
+  .review-grid{grid-template-columns:1fr}
+  .aux-grid{grid-template-columns:1fr}
+  .topic-grid{grid-template-columns:1fr}
+  .v-item{grid-template-columns:1fr}
+  .v-thumb{width:100%;aspect-ratio:16/9}
+  .v-ops{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr}
+  section[id],div[id]{scroll-margin-top:150px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-head">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-tag">官方发布</span>
+      <ul class="notice-track" id="noticeTrack">
+        <li class="on"><b>12月1日</b> 冬季剧集专题《长夜有灯》上线，首批收录 18 部高清正版剧集</li>
+        <li><b>11月28日</b> 创作者扶持计划第三期开放报名，通过审核可获首页推荐位</li>
+        <li><b>11月25日</b> 移动端播放器升级至 3.2，支持倍速记忆与断点续播</li>
+        <li><b>11月21日</b> 87影院官方发布年度片单投票，用户可参与年度口碑榜投票</li>
+      </ul>
+      <a class="notice-more" href="#news">全部动态</a>
+    </div>
+  </div>
+  <header>
+    <div class="wrap head-main">
+      <a class="brand" href="#top" aria-label="87影院官方网站首页">
+        <span class="brand-mark">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5.5l11 6.5-11 6.5z" fill="#7fe3ef"/></svg>
+        </span>
+        <span class="brand-txt">
+          <strong>87影院</strong>
+          <span>VIDEO · 官方站</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#top" class="active">首页</a>
+        <a href="#focus">焦点推荐</a>
+        <a href="#videos">剧集电影</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#guide">观影指南</a>
+        <a href="#news">企业动态</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索剧集 / 电影 / 创作者" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="btn btn-primary" type="button" data-open="submit">投稿入口</button>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+    <div class="mobile-panel" id="mobilePanel">
+      <a href="#top">首页</a>
+      <a href="#focus">焦点推荐</a>
+      <a href="#videos">剧集电影</a>
+      <a href="#topics">专题企划</a>
+      <a href="#creators">创作者</a>
+      <a href="#reviews">用户口碑</a>
+      <a href="#guide">观影指南</a>
+      <a href="#news">企业动态</a>
+      <div class="search-box">
+        <input id="searchInputMobile" type="search" placeholder="搜索剧集 / 电影 / 创作者" aria-label="站内搜索移动端">
+        <button type="button" id="searchBtnMobile">搜索</button>
+      </div>
+      <div class="search-tip" id="searchTipMobile"></div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">官方网站 · 企业级影视平台</span>
+        <h1>87影院在线观看电视剧电影网</h1>
+        <p class="hero-lead">作为深耕在线观看电视剧电影领域的视频品牌，87影院官方网站为观众与创作者搭建高品质内容生态：高清正版剧集、电影每日更新，专业策展与真实口碑并行，让每一次打开都值得信赖。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">立即观看</a>
+          <a class="btn btn-ghost" href="#creators">认识创作者</a>
+          <button class="btn btn-soft" type="button" data-open="submit">上传作品</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1.8<em>万+</em></b><span>高清正版片库</span></div>
+          <div class="stat"><b>42<em>万</em></b><span>月度活跃观众</span></div>
+          <div class="stat"><b>96<em>%</em></b><span>用户口碑好评率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="hero-chip">本周主推</span>
+        <div class="hero-frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 560'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230f2a6b'/%3E%3Cstop offset='0.55' stop-color='%231d4ed8'/%3E%3Cstop offset='1' stop-color='%230bb5c9'/%3E%3C/linearGradient%3E%3ClinearGradient id='glow' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%237fe3ef'/%3E%3Cstop offset='1' stop-color='%23ffd76e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='560' fill='url(%23sky)'/%3E%3Ccircle cx='620' cy='140' r='86' fill='%23ffffff' opacity='0.12'/%3E%3Ccircle cx='620' cy='140' r='52' fill='url(%23glow)' opacity='0.75'/%3E%3Cpath d='M0 400 L160 320 L300 380 L470 290 L640 360 L800 300 L800 560 L0 560 Z' fill='%230a1a3d' opacity='0.85'/%3E%3Cpath d='M0 460 L180 400 L360 450 L540 390 L800 440 L800 560 L0 560 Z' fill='%23061126'/%3E%3Crect x='96' y='196' width='250' height='150' rx='12' fill='%23061126' opacity='0.55' stroke='%237fe3ef' stroke-opacity='0.5'/%3E%3Ccircle cx='221' cy='271' r='34' fill='%23ffffff' opacity='0.92'/%3E%3Cpath d='M210 254 L240 271 L210 288 Z' fill='%231d4ed8'/%3E%3Crect x='96' y='360' width='150' height='12' rx='6' fill='%237fe3ef' opacity='0.7'/%3E%3Crect x='96' y='384' width='96' height='10' rx='5' fill='%23ffffff' opacity='0.35'/%3E%3C/svg%3E" alt="87影院官方网站首页主视觉：夜幕城市与播放界面构成的剧集推荐画面" width="800" height="560">
+        </div>
+        <div class="hero-badge">
+          <b>《长夜有灯》全 24 集</b>
+          冬季治愈系剧集 · 每周三更新两集
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点 -->
+  <section class="section" id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Focus</div>
+          <h2>87影院焦点推荐：本周值得打开的好内容</h2>
+          <p>由官方编辑团队与社区创作者共同筛选，聚焦在线观看电视剧电影场景下的高品质剧集、纪录片与原创短片。</p>
+        </div>
+        <a class="sec-link" href="#videos">查看全部 →</a>
+      </div>
+      <div class="focus-grid">
+        <article class="focus-main">
+          <div class="cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 405'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230a3a5c'/%3E%3Cstop offset='1' stop-color='%230bb5c9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='720' height='405' fill='url(%23a)'/%3E%3Crect x='0' y='300' width='720' height='105' fill='%23061126' opacity='0.6'/%3E%3Ccircle cx='152' cy='150' r='72' fill='%23ffffff' opacity='0.14'/%3E%3Cpath d='M90 300 L200 210 L290 268 L400 196 L520 270 L640 214 L720 260 L720 405 L0 405 L0 320 Z' fill='%23061126' opacity='0.72'/%3E%3Crect x='250' y='126' width='220' height='126' rx='10' fill='%23ffffff' opacity='0.1' stroke='%237fe3ef' stroke-opacity='0.55'/%3E%3Ccircle cx='360' cy='189' r='26' fill='%23ffffff' opacity='0.9'/%3E%3Cpath d='M352 176 L376 189 L352 202 Z' fill='%231d4ed8'/%3E%3C/svg%3E" alt="焦点剧集《长夜有灯》海报：夜色海岸与播放窗口交叠的画面" width="720" height="405">
+            <span class="play-dot" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#1d4ed8"><path d="M8 5.5l11 6.5-11 6.5z"/></svg></span>
+          </div>
+          <div class="body">
+            <div class="tag-row"><span class="tag">剧集</span><span class="tag alt">治愈</span><span class="tag warm">官方精选</span></div>
+            <h3>《长夜有灯》：在城市的深夜，为普通人的坚持留一盏灯</h3>
+            <p class="desc">跟随三名夜班工作者穿过凌晨的街道，记录他们如何在高清镜头里被看见。作为87影院冬季企划的开篇，本剧用克制的叙事与真实的对白，回应“值得信赖的陪伴”这一品牌命题。</p>
+            <div class="meta-row">
+              <span>创作者 <b>夜航工作室</b></span>
+              <span>播放 <b>12.6万</b></span>
+              <span>点赞 <b>8600</b></span>
+              <span>收藏 <b>4200</b></span>
+            </div>
+            <div class="v-ops" style="justify-content:flex-start">
+              <button class="icon-btn js-like" type="button" data-count="8600">♡ 点赞 <span class="n">8600</span></button>
+              <button class="icon-btn js-save" type="button">☆ 收藏</button>
+              <button class="icon-btn js-share" type="button" data-title="《长夜有灯》">分享</button>
+            </div>
+          </div>
+        </article>
+        <div class="focus-side">
+          <article class="mini-card">
+            <span class="mini-idx">01</span>
+            <div><h4>《山城十二时辰》城市纪录片</h4><p>跟随一位早班索道司机，记录山城从雾里醒来的六个小时。</p></div>
+          </article>
+          <article class="mini-card">
+            <span class="mini-idx n2">02</span>
+            <div><h4>一口气看完《灯塔看守人》</h4><p>四十分钟讲透一部年度口碑电影的镜头语言与配乐设计。</p></div>
+          </article>
+          <article class="mini-card">
+            <span class="mini-idx n3">03</span>
+            <div><h4>幕后：一场雨戏是怎么拍成的</h4><p>三台机器、两吨水、十七次重来，剧组把细节摊开给你看。</p></div>
+          </article>
+          <article class="mini-card">
+            <span class="mini-idx n4">04</span>
+            <div><h4>新人导演的第一部长片</h4><p>从剧本围读到首映红毯，一部小成本电影的完整成长记录。</p></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频列表 -->
+  <section class="section" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Library</div>
+          <h2>剧集与电影：在线观看电视剧电影网的精选片单</h2>
+          <p>以文字索引为主的高清片单，重点条目配有缩略图；所有内容均来自官方正版授权与创作者原创投稿。</p>
+        </div>
+      </div>
+      <div class="video-list">
+
+        <article class="v-item">
+          <div>
+            <h3>《潮汐图书馆》第 1-8 集：一座海边小城的阅读与告别</h3>
+            <p class="v-desc">剧集以图书馆搬迁为线索，串起三代读者的记忆。镜头克制，配乐轻盈，适合在夜里安静看完。</p>
+            <div class="tag-row"><span class="tag">剧集</span><span class="tag alt">文学改编</span><span class="tag warm">高清</span></div>
+            <div class="v-stats"><span>创作者：海盐摄制组</span><span>播放 9.8万</span><span>点赞 6100</span><span>收藏 3300</span></div>
+          </div>
+          <div class="v-ops">
+            <div class="v-thumb"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 180'%3E%3Cdefs%3E%3ClinearGradient id='b' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23cfe8f7'/%3E%3Cstop offset='1' stop-color='%232f8fb5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='320' height='180' fill='url(%23b)'/%3E%3Crect x='40' y='58' width='120' height='86' fill='%23ffffff' opacity='0.82'/%3E%3Crect x='52' y='72' width='20' height='58' fill='%231d4ed8' opacity='0.55'/%3E%3Crect x='80' y='72' width='20' height='58' fill='%230bb5c9' opacity='0.55'/%3E%3Crect x='108' y='72' width='20' height='58' fill='%23f59f00' opacity='0.55'/%3E%3Cpath d='M0 150 Q80 130 160 150 T320 145 L320 180 L0 180 Z' fill='%230a3a5c' opacity='0.7'/%3E%3C/svg%3E" alt="剧集《潮汐图书馆》缩略图：海边图书馆与书架剪影" width="320" height="180"></div>
+            <button class="icon-btn js-like" type="button" data-count="6100">♡ 点赞 <span class="n">6100</span></button>
+            <button class="icon-btn js-save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div>
+            <h3>《一碗面的凌晨三点》：夜宵摊主的一天</h3>
+            <p class="v-desc">短纪录片，记录一对夫妻档面摊从备料到收摊的十八个小时，也记录一座城市最真实的后半夜。</p>
+            <div class="tag-row"><span class="tag alt">纪录片</span><span class="tag">日常记录</span></div>
+            <div class="v-stats"><span>创作者：老周拍片</span><span>播放 7.2万</span><span>点赞 5400</span><span>收藏 2600</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="icon-btn js-like" type="button" data-count="5400">♡ 点赞 <span class="n">5400</span></button>
+            <button class="icon-btn js-save" type="button">☆ 收藏</button>
+            <button class="icon-btn js-share" type="button" data-title="《一碗面的凌晨三点》">分享</button>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div>
+            <h3>《云上邮路》第 9 集：海拔四千米的投递</h3>
+            <p class="v-desc">偏远地区邮递员的日常，本集跟随雨季最险的一段山路，记录一份信件的完整旅程。</p>
+            <div class="tag-row"><span class="tag">剧集</span><span class="tag alt">户外</span><span class="tag warm">企业推荐</span></div>
+            <div class="v-stats"><span>创作者：行迹影像</span><span>播放 6.5万</span><span>点赞 4900</span><span>收藏 2100</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="icon-btn js-like" type="button" data-count="4900">♡ 点赞 <span class="n">4900</span></button>
+            <button class="icon-btn js-save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div>
+            <h3>《胶片里的旧城》：用 16mm 记录一条老街的最后一个夏天</h3>
+            <p class="v-desc">独立创作者自费拍摄的城市影像，粗颗粒与自然光，保留老街拆迁前的最后一段日常。</p>
+            <div class="tag-row"><span class="tag warm">原创</span><span class="tag">城市探索</span></div>
+            <div class="v-stats"><span>创作者：柯达与雨</span><span>播放 5.1万</span><span>点赞 4300</span><span>收藏 2800</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="icon-btn js-like" type="button" data-count="4300">♡ 点赞 <span class="n">4300</span></button>
+            <button class="icon-btn js-save" type="button">☆ 收藏</button>
+            <button class="icon-btn js-share" type="button" data-title="《胶片里的旧城》">分享</button>
+          </div>
+        </article>
+
+        <article class="v-item">
+          <div>
+            <h3>《周末放映厅》第 42 期：四部适合冬日重看的电影</h3>
+            <p class="v-desc">影评人圆桌对谈，从画面、配乐到叙事节奏，拆解四部经典影片为什么值得反复观看。</p>
+            <div class="tag-row"><span class="tag">影评</span><span class="tag alt">深度测评</span></div>
+            <div class="v-stats"><span>创作者：放映员阿岚</span><span>播放 4.7万</span><span>点赞 3900</span><span>收藏 1700</span></div>
+          </div>
+          <div class="v-ops">
+            <button class="icon-btn js-like" type="button" data-count="3900">♡ 点赞 <span class="n">3900</span></button>
+            <button class="icon-btn js-save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题 -->
+  <section class="section" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Series</div>
+          <h2>品牌专题企划：把剧集做成可以被讨论的内容</h2>
+          <p>87影院持续运营的专题栏目，围绕在线观看电视剧电影的观看习惯与创作方法，输出有观点的精品内容。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Cdefs%3E%3ClinearGradient id='c' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23fff2d6'/%3E%3Cstop offset='1' stop-color='%23f59f00'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='270' fill='url(%23c)'/%3E%3Ccircle cx='360' cy='74' r='48' fill='%23ffffff' opacity='0.55'/%3E%3Cpath d='M0 210 L120 160 L230 200 L340 150 L480 196 L480 270 L0 270 Z' fill='%238a5a00' opacity='0.55'/%3E%3Crect x='60' y='70' width='150' height='96' rx='9' fill='%23ffffff' opacity='0.85'/%3E%3Ccircle cx='135' cy='118' r='20' fill='%23f59f00'/%3E%3Cpath d='M129 108 L146 118 L129 128 Z' fill='%23ffffff'/%3E%3C/svg%3E" alt="冬季剧集专题《长夜有灯》封面：暖色灯光与播放窗口" width="480" height="270">
+          <div class="tb">
+            <h3>冬季剧集专题《长夜有灯》</h3>
+            <p>以“城市里的夜行者”为主题，收录 18 部高清正版剧集，覆盖职场、家庭与城市记录三个方向。</p>
+            <ul class="topic-items">
+              <li>《长夜有灯》全 24 集，每周三更新</li>
+              <li>《末班公交》六集短剧，一次放出</li>
+              <li>夜班工作者纪录片合辑，共 9 部</li>
+            </ul>
+            <span class="topic-status">更新中 · 已上线 18 部</span>
+          </div>
+        </article>
+        <article class="topic-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Cdefs%3E%3ClinearGradient id='d' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230a7f67'/%3E%3Cstop offset='1' stop-color='%2312b886'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='270' fill='url(%23d)'/%3E%3Crect x='0' y='190' width='480' height='80' fill='%23054b3d' opacity='0.6'/%3E%3Cpath d='M60 190 L150 110 L230 160 L310 96 L400 170 L480 130 L480 270 L0 270 L0 200 Z' fill='%23054b3d' opacity='0.7'/%3E%3Ccircle cx='380' cy='64' r='30' fill='%23ffffff' opacity='0.3'/%3E%3Crect x='70' y='60' width='110' height='62' rx='8' fill='%23ffffff' opacity='0.2' stroke='%23ffffff' stroke-opacity='0.5'/%3E%3C/svg%3E" alt="创作者扶持计划专题封面：山谷绿意与拍摄取景框" width="480" height="270">
+          <div class="tb">
+            <h3>创作者扶持计划第三期</h3>
+            <p>面向原创影像作者的持续运营计划，提供流量扶持、官方推荐位与剪辑工具支持，面向全行业开放报名。</p>
+            <ul class="topic-items">
+              <li>投稿攻略：三分钟讲清题材与格式要求</li>
+              <li>往期入选作品合集，共 24 部</li>
+              <li>创作者访谈：从投稿到首页推荐的第 30 天</li>
+            </ul>
+            <span class="topic-status">报名中 · 截止 12 月 20 日</span>
+          </div>
+        </article>
+        <article class="topic-card">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 270'%3E%3Cdefs%3E%3ClinearGradient id='e' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%236741d9'/%3E%3Cstop offset='1' stop-color='%23b197fc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='480' height='270' fill='url(%23e)'/%3E%3Crect x='50' y='46' width='380' height='178' rx='12' fill='%23ffffff' opacity='0.14'/%3E%3Crect x='50' y='46' width='380' height='30' rx='12' fill='%23ffffff' opacity='0.24'/%3E%3Ccircle cx='72' cy='61' r='5' fill='%23ffffff' opacity='0.8'/%3E%3Ccircle cx='90' cy='61' r='5' fill='%23ffffff' opacity='0.6'/%3E%3Crect x='74' y='98' width='150' height='10' rx='5' fill='%23ffffff' opacity='0.6'/%3E%3Crect x='74' y='120' width='230' height='10' rx='5' fill='%23ffffff' opacity='0.4'/%3E%3Crect x='74' y='142' width='190' height='10' rx='5' fill='%23ffffff' opacity='0.4'/%3E%3Crect x='74' y='176' width='86' height='26' rx='13' fill='%23ffffff' opacity='0.75'/%3E%3C/svg%3E" alt="年度口碑榜专题封面：榜单界面与紫色渐变背景" width="480" height="270">
+          <div class="tb">
+            <h3>年度口碑榜投票企划</h3>
+            <p>由用户投票与编辑评审共同产生的年度榜单，覆盖剧集、电影、原创短片与创作者四类奖项。</p>
+            <ul class="topic-items">
+              <li>投票规则与评选维度说明</li>
+              <li>入围名单公布：共 40 部作品</li>
+              <li>往届口碑榜回顾与数据解读</li>
+            </ul>
+            <span class="topic-status">投票中 · 已有 3.6 万人参与</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关键词解析 -->
+  <section class="section" id="guide">
+    <div class="wrap">
+      <div class="parse">
+        <h2>关键词深度解析：为什么“在线观看电视剧电影网”需要被认真做</h2>
+        <p class="sub">87影院官方网站的内容团队，把长期运营中沉淀的方法与判断写在这里，供观众与创作者参考。</p>
+        <div class="parse-grid">
+          <div class="parse-block">
+            <h3>一、从“能看”到“看得好”：在线观看的体验分水岭</h3>
+            <p>在线观看电视剧电影网的核心并不是片库有多长，而是观众能否在最短时间内找到自己想看的内容。87影院把首页的决策路径压缩成三步：先看焦点推荐，再按题材筛选，最后进入创作者主页。我们统计过，一位新用户从进入到开始播放的平均时间约为 26 秒，这个数字背后是分类结构、封面信息密度与播放器加载速度的共同努力。</p>
+            <p>在高清体验上，平台对码率、音轨与字幕做了统一规范：正版剧集提供多档清晰度，移动端默认开启智能缓冲，弱网环境下自动降档而不中断。我们相信，真正的专业不是堆砌参数，而是让观众几乎感受不到技术的存在，只记得剧情本身。</p>
+          </div>
+          <div class="parse-block">
+            <h3>二、正版与原创并行：内容生态的两条腿</h3>
+            <p>一家值得信赖的影视平台，必须同时处理两件事：一方面与版权方建立稳定的正版合作，保证剧集与电影更新的及时性；另一方面为独立创作者提供可被看见的空间。87影院的内容生态因此分成两条线：官方片库负责广度，创作者社区负责温度。二者在前端以统一的卡片呈现，但来源、授权与更新节奏都标注得清清楚楚。</p>
+            <p>我们也把“原创”做成可验证的机制：投稿作品需经过人工审核，创作者主页展示作品数量与更新记录，用户可以对内容质量进行反馈。持续运营不是口号，而是每一个环节都留下可追溯的痕迹。</p>
+          </div>
+          <div class="parse-block">
+            <h3>三、社区与口碑：让观众参与内容判断</h3>
+            <p>在87影院，评分与评论不是装饰。我们把用户评价按维度拆分：叙事、画面、配乐、节奏，各自独立展示，避免一条差评掩盖全部优点。观众可以看到“为什么有人说好”，也能看到“哪里可能不适合自己”。这种透明度让口碑更接近真实，也让创作者获得具体可改进的反馈。</p>
+            <p>社区活动同样围绕内容展开：每周一次的主题放映讨论、每月一次的创作挑战、每季度一次的口碑榜投票。我们更关心长期陪伴，而不是短期流量。用户至上的意思，是允许有人说“不好看”，并且这些声音依然被认真对待。</p>
+          </div>
+          <div class="parse-block">
+            <h3>四、面向未来的品牌承诺：稳定、清晰、有温度</h3>
+            <p>作为深耕垂直领域的视频品牌，87影院给自己定的方向很朴素：片库稳定更新、页面清晰易用、内容有真实的温度。行业里关于流量的讨论很多，但企业真正能留下的，是作品与观众之间的信任关系。我们会在每一次改版中保留熟悉的结构，也会在每一个新板块里说明它为什么存在。</p>
+            <p>接下来的一年，平台将上线更细的题材索引、创作者成长档案与跨设备观看记录同步。我们希望“在线观看电视剧电影网”不只是一个搜索词，而是一种被反复验证的体验：打开就知道看什么，看完还愿意留下几句话。</p>
+          </div>
+        </div>
+        <div class="parse-note">
+          <span>内容说明：本文由87影院官方网站编辑团队撰写，用于介绍平台的内容理念与运营机制。</span>
+          <a class="btn btn-soft" href="#reviews">看看用户怎么说</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section class="section" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Creators</div>
+          <h2>创作者矩阵：把镜头交给长期认真拍片的人</h2>
+          <p>他们来自不同城市与行业，持续为87影院提供原创、真实的影像内容，也构成了平台内容生态的底色。</p>
+        </div>
+        <a class="sec-link" href="#submitArea">成为创作者 →</a>
+      </div>
+      <div class="author-grid">
+
+        <article class="author-card">
+          <span class="avatar av1">夜</span>
+          <div>
+            <h3>夜航工作室 <span class="author-field">剧集创作</span></h3>
+            <p>专注城市夜题材的四人小组，擅长用自然光与长镜头记录普通人的深夜时刻。代表作《长夜有灯》《末班公交》，作品多采用纪实与剧情结合的方式，镜头克制，对白真实。</p>
+            <div class="author-nums"><span>作品 <b>36</b></span><span>粉丝 <b>8.2万</b></span><span>更新时间 <b>每周三</b></span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar av2">周</span>
+          <div>
+            <h3>老周拍片 <span class="author-field">生活纪录</span></h3>
+            <p>前报社摄影记者，现为独立纪录片创作者。习惯用一台机器跟拍一整天，把剪辑的主动权交给素材本身。关注夜宵摊、菜市场与老手艺，作品被观众称为“有烟火气的影像”。</p>
+            <div class="author-nums"><span>作品 <b>52</b></span><span>粉丝 <b>6.4万</b></span><span>更新时间 <b>每周日</b></span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar av3">迹</span>
+          <div>
+            <h3>行迹影像 <span class="author-field">户外纪实</span></h3>
+            <p>三人户外摄制团队，长期在高原与山地拍摄。擅长在极端天气下完成稳定画面，作品以《云上邮路》《山脊线》系列为代表，强调真实的时间感与地理细节，不做夸张的情绪渲染。</p>
+            <div class="author-nums"><span>作品 <b>28</b></span><span>粉丝 <b>5.1万</b></span><span>更新时间 <b>双周更</b></span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar av4">岚</span>
+          <div>
+            <h3>放映员阿岚 <span class="author-field">影评解读</span></h3>
+            <p>电影资料馆放映员，做影评视频七年。擅长把镜头语言拆成普通观众能听懂的语言，从构图、剪辑到配乐逐层分析。坚持每期只讲透一部作品，不追热点，不做夸张标题。</p>
+            <div class="author-nums"><span>作品 <b>64</b></span><span>粉丝 <b>9.6万</b></span><span>更新时间 <b>每周五</b></span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar av5">海</span>
+          <div>
+            <h3>海盐摄制组 <span class="author-field">文学改编</span></h3>
+            <p>由编剧与摄影组成的双人组合，专注把短篇小说改编为影像。作品节奏缓慢，重视环境声与留白，代表作《潮汐图书馆》系列在小成本制作条件下保持了稳定的画面品质。</p>
+            <div class="author-nums"><span>作品 <b>19</b></span><span>粉丝 <b>4.3万</b></span><span>更新时间 <b>每月更新</b></span></div>
+          </div>
+        </article>
+
+        <article class="author-card">
+          <span class="avatar av6">柯</span>
+          <div>
+            <h3>柯达与雨 <span class="author-field">胶片影像</span></h3>
+            <p>独立影像作者，坚持使用 16mm 与过期胶片拍摄城市题材。作品颗粒感明显、色调偏暖，记录老街、旧车站与即将消失的生活场景，为平台提供差异化的原创内容。</p>
+            <div class="author-nums"><span>作品 <b>14</b></span><span>粉丝 <b>3.2万</b></span><span>更新时间 <b>不定期</b></span></div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价与榜单 -->
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Community</div>
+          <h2>用户口碑：真实评价与本周热度榜</h2>
+          <p>来自社区的短评与观看反馈，覆盖画质、内容、播放体验等不同维度，也构成了87影院持续运营的依据。</p>
+        </div>
+      </div>
+      <div class="aux-grid" style="margin-bottom:22px">
+        <div class="panel">
+          <h3>本周热度榜</h3>
+          <ul class="rank-list">
+            <li><span class="rank-no top">1</span><span>《长夜有灯》第 1-8 集<small>夜航工作室 · 剧集</small></span><small>12.6万</small></li>
+            <li><span class="rank-no top">2</span><span>《潮汐图书馆》全 8 集<small>海盐摄制组 · 剧集</small></span><small>9.8万</small></li>
+            <li><span class="rank-no">3</span><span>《一碗面的凌晨三点》<small>老周拍片 · 纪录片</small></span><small>7.2万</small></li>
+            <li><span class="rank-no">4</span><span>《云上邮路》第 9 集<small>行迹影像 · 剧集</small></span><small>6.5万</small></li>
+            <li><span class="rank-no">5</span><span>《胶片里的旧城》<small>柯达与雨 · 原创</small></span><small>5.1万</small></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>评分摘要</h3>
+          <ul class="rank-list">
+            <li><span class="rank-no top">画</span><span>画面与清晰度<small>用户评价维度</small></span><small>9.3 分</small></li>
+            <li><span class="rank-no top">演</span><span>表演与叙事<small>用户评价维度</small></span><small>8.9 分</small></li>
+            <li><span class="rank-no">乐</span><span>配乐与声音<small>用户评价维度</small></span><small>9.1 分</small></li>
+            <li><span class="rank-no">播</span><span>播放器体验<small>用户评价维度</small></span><small>8.7 分</small></li>
+            <li><span class="rank-no">荐</span><span>推荐准确度<small>用户评价维度</small></span><small>8.8 分</small></li>
+          </ul>
+        </div>
+      </div>
+      <div class="review-grid">
+
+        <article class="review">
+          <div class="who"><span class="avatar av1">林</span><div><strong>林间有风</strong><span>观剧 3 年</span></div></div>
+          <div class="stars">★★★★★</div>
+          <p>《长夜有灯》是我今年看过最舒服的剧，没有刻意煽情，夜班司机的对白写得很实在。高清画质在暗部细节上处理得很好，值得专门打开电视看一遍。</p>
+          <span class="stamp">12 月 1 日 · 剧集评价</span>
+        </article>
+
+        <article class="review">
+          <div class="who"><span class="avatar av3">何</span><div><strong>何同学不熬夜</strong><span>观影 1 年</span></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>搜索和分类挺清楚的，找纪录片很快。唯一想提的是希望增加“看完再推荐同类”的入口，现在还得自己翻专题，稍微有点绕。</p>
+          <span class="stamp">11 月 30 日 · 平台体验</span>
+        </article>
+
+        <article class="review">
+          <div class="who"><span class="avatar av2">阿</span><div><strong>阿吉的周末</strong><span>社区活跃用户</span></div></div>
+          <div class="stars">★★★★★</div>
+          <p>作为一个喜欢在深夜看片的人，87影院的播放器断点续播很省心。上次在地铁上看到一半，回家打开直接接着播，这个细节真的加分。</p>
+          <span class="stamp">11 月 29 日 · 播放器反馈</span>
+        </article>
+
+        <article class="review">
+          <div class="who"><span class="avatar av4">陈</span><div><strong>陈默看电影</strong><span>影评投稿者</span></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>投稿通道挺顺畅，提交后三天收到人工反馈，指出了片头字幕和音轨的问题，很具体。作为创作者，我更在意这种认真，而不是一句模棱两可的“通过”。</p>
+          <span class="stamp">11 月 27 日 · 投稿体验</span>
+        </article>
+
+        <article class="review">
+          <div class="who"><span class="avatar av5">小</span><div><strong>小满在南方</strong><span>观剧 2 年</span></div></div>
+          <div class="stars">★★★★★</div>
+          <p>专题策划是真的用心，《胶片里的旧城》这种小众内容也能上首页。希望多做一些城市影像合集，我愿意为这种内容反复来。</p>
+          <span class="stamp">11 月 26 日 · 内容策划</span>
+        </article>
+
+        <article class="review">
+          <div class="who"><span class="avatar av6">老</span><div><strong>老陶的客厅</strong><span>家庭用户</span></div></div>
+          <div class="stars">★★★★☆</div>
+          <p>家里长辈也会用，字大、按钮明显，这点做得比很多平台好。就是有些剧集更新提醒不太显眼，建议在首页加个小角标。</p>
+          <span class="stamp">11 月 24 日 · 使用建议</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 辅助区 -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">News &amp; Help</div>
+          <h2>企业动态与观影指南</h2>
+          <p>官方发布的平台更新、合作进展与常见问题，帮助观众更快了解87影院的运营节奏。</p>
+        </div>
+      </div>
+      <div class="aux-grid">
+        <div class="panel">
+          <h3>企业动态</h3>
+          <ul class="news-list">
+            <li><time>12.01</time><span><b>冬季剧集专题上线</b>：首批收录 18 部高清正版剧集，专题页同步开放。</span></li>
+            <li><time>11.28</time><span><b>创作者扶持计划第三期</b>：开放报名，提供首页推荐位与剪辑工具支持。</span></li>
+            <li><time>11.25</time><span><b>播放器 3.2 版本</b>：支持倍速记忆与断点续播，移动端优先推送。</span></li>
+            <li><time>11.21</time><span><b>年度口碑榜投票</b>：用户投票通道开启，覆盖四类奖项。</span></li>
+          </ul>
+        </div>
+        <div class="panel" id="faq">
+          <h3>常见问题</h3>
+          <details open>
+            <summary>87影院的剧集与电影是正版吗？</summary>
+            <p>平台内容分为正版授权片库与创作者原创投稿两部分，来源在详情页均有明确标注，官方发布的内容会带有对应标识。</p>
+          </details>
+          <details>
+            <summary>在线观看是否支持高清画质？</summary>
+            <p>正版剧集与电影提供多档清晰度，默认根据网络环境智能选择。可在播放器内手动切换，高清模式下建议使用稳定网络。</p>
+          </details>
+          <details>
+            <summary>如何成为平台创作者并投稿？</summary>
+            <p>点击页面上方“投稿入口”填写作品信息与联系方式，审核周期一般为三个工作日。通过后会收到具体的修改建议或上线通知。</p>
+          </details>
+          <details>
+            <summary>观看记录可以在不同设备同步吗？</summary>
+            <p>登录同一账号后，观看记录与收藏会在联网状态下自动同步，当前支持网页端与移动端。</p>
+          </details>
+          <details>
+            <summary>遇到播放异常怎么办？</summary>
+            <p>可先尝试切换清晰度或刷新页面；若仍然异常，通过页面底部的联系方式反馈，并附上设备型号与网络环境，便于排查。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作与投稿 -->
+  <section class="section" id="submitArea">
+    <div class="wrap">
+      <div class="aux-grid">
+        <div class="panel">
+          <h3>合作品牌与伙伴</h3>
+          <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:14px">87影院与内容机构、影像设备品牌及城市文化项目保持长期合作，共同推动原创影像的持续运营。</p>
+          <div class="brands">
+            <span class="brand-pill">海盐文化</span>
+            <span class="brand-pill">行迹纪实</span>
+            <span class="brand-pill">城市影像计划</span>
+            <span class="brand-pill">夜航工作室</span>
+            <span class="brand-pill">光影器材社</span>
+            <span class="brand-pill">南方短片展</span>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>联系与投稿</h3>
+          <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:10px">投稿邮箱：creator@example.com（工作日 10:00-18:00 回复）</p>
+          <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:16px">商务合作：请通过投稿入口提交合作方向与项目简介，我们会在一周内联系。</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <button class="btn btn-primary" type="button" data-open="submit">立即投稿</button>
+            <button class="btn btn-ghost js-feedback" type="button" data-open="feedback">问题反馈</button>
+            <button class="btn btn-soft js-share" type="button" data-title="87影院官方网站">分享本站</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand" style="gap:10px">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5.5l11 6.5-11 6.5z" fill="#7fe3ef"/></svg>
+          </span>
+          <span class="brand-txt"><strong>87影院</strong><span>VIDEO · 官方站</span></span>
+        </div>
+        <p>87影院官方网站，专注在线观看电视剧电影的视频品牌。以高清正版片库与原创创作者社区为核心，持续运营值得信赖的内容生态。</p>
+      </div>
+      <div>
+        <h4>浏览内容</h4>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#videos">剧集与电影</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与合规</h4>
+        <ul>
+          <li>投稿邮箱：creator@example.com</li>
+          <li>商务合作：合作入口提交</li>
+          <li>版权与投诉：版权页说明</li>
+          <li>内容审核：人工复核机制</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 87影院官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：示例备案 2026000000 号</span>
+      <span>本站内容包含正版授权与原创投稿，转载请注明出处</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalDesc">填写作品信息，87影院官方编辑会在三个工作日内回复。</p>
+    <form id="modalForm">
+      <div id="submitFields">
+        <label for="mName">作品名称</label>
+        <input id="mName" type="text" placeholder="例如：《长夜有灯》第 1 集" autocomplete="off">
+        <label for="mType">作品类型</label>
+        <select id="mType">
+          <option>剧集</option>
+          <option>电影</option>
+          <option>纪录片</option>
+          <option>原创短片</option>
+          <option>影评解读</option>
+        </select>
+        <label for="mContact">联系方式</label>
+        <input id="mContact" type="text" placeholder="邮箱或手机号" autocomplete="off">
+        <label for="mIntro">作品简介</label>
+        <textarea id="mIntro" placeholder="简要说明内容主题、时长与拍摄完成情况"></textarea>
+      </div>
+      <div id="feedbackFields" style="display:none">
+        <label for="fType">问题类型</label>
+        <select id="fType">
+          <option>播放异常</option>
+          <option>内容反馈</option>
+          <option>账号与记录</option>
+          <option>其他建议</option>
+        </select>
+        <label for="fDesc">问题描述</label>
+        <textarea id="fDesc" placeholder="请描述具体情况，便于我们定位问题"></textarea>
+      </div>
+    </form>
+    <div class="modal-ops">
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalConfirm">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareMask" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享给朋友</h3>
+    <p id="shareDesc">选择一个分享方式，或复制链接发送。</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <button class="btn btn-soft" type="button" data-share="wechat">微信</button>
+      <button class="btn btn-soft" type="button" data-share="weibo">微博</button>
+      <button class="btn btn-soft" type="button" data-share="qq">QQ</button>
+      <button class="btn btn-ghost" type="button" id="copyLink">复制链接</button>
+    </div>
+    <div class="modal-ops">
+      <button class="btn btn-ghost" type="button" id="shareClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 公告条轮播 */
+  var track = document.getElementById('noticeTrack');
+  if(track){
+    var items = track.querySelectorAll('li');
+    var idx = 0;
+    setInterval(function(){
+      items[idx].classList.remove('on');
+      idx = (idx + 1) % items.length;
+      items[idx].classList.add('on');
+    }, 4200);
+  }
+
+  /* 移动端导航 */
+  var toggle = document.getElementById('menuToggle');
+  var panel = document.getElementById('mobilePanel');
+  if(toggle && panel){
+    toggle.addEventListener('click', function(){
+      var open = panel.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    panel.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        panel.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 2200);
+  }
+
+  /* 搜索 */
+  function doSearch(input, tip){
+    var v = (input && input.value || '').trim();
+    if(!v){
+      if(tip) tip.textContent = '请输入剧集、电影或创作者名称';
+      toast('请输入关键词后再搜索');
+      return;
+    }
+    if(tip) tip.textContent = '正在为你筛选：' + v;
+    toast('已为你筛选「' + v + '」相关内容');
+    var target = document.getElementById('videos');
+    if(target) target.scrollIntoView({behavior:'smooth', block:'start'});
+  }
+  var sBtn = document.getElementById('searchBtn');
+  var sInput = document.getElementById('searchInput');
+  if(sBtn && sInput){ sBtn.addEventListener('click', function(){ doSearch(sInput, null); }); }
+  if(sInput){ sInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(sInput, null); } }); }
+  var sBtnM = document.getElementById('searchBtnMobile');
+  var sInputM = document.getElementById('searchInputMobile');
+  var sTipM = document.getElementById('searchTipMobile');
+  if(sBtnM && sInputM){ sBtnM.addEventListener('click', function(){ doSearch(sInputM, sTipM); }); }
+  if(sInputM){ sInputM.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(sInputM, sTipM); } }); }
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var numEl = btn.querySelector('.n');
+      var liked = btn.classList.toggle('liked');
+      var cur = base + (liked ? 1 : 0);
+      if(numEl) numEl.textContent = String(cur);
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<span class="n">' + cur + '</span>';
+      toast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      // 重新绑定数字展示（innerHTML 替换后无需额外事件）
+    });
+  });
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '♥ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，可在个人页查看' : '已取消收藏');
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var submitFields = document.getElementById('submitFields');
+  var feedbackFields = document.getElementById('feedbackFields');
+  function openModal(kind){
+    if(kind === 'feedback'){
+      modalTitle.textContent = '问题反馈';
+      modalDesc.textContent = '请描述你遇到的问题，87影院官方会尽快跟进。';
+      submitFields.style.display = 'none';
+      feedbackFields.style.display = 'block';
+    }else{
+      modalTitle.textContent = '投稿入口';
+      modalDesc.textContent = '填写作品信息，87影院官方编辑会在三个工作日内回复。';
+      submitFields.style.display = 'block';
+      feedbackFields.style.display = 'none';
+    }
+    mask.classList.add('on');
+  }
+  document.querySelectorAll('[data-open]').forEach(function(el){
+    el.addEventListener('click', function(){ openModal(el.getAttribute('data-open')); });
+  });
+  document.getElementById('modalCancel').addEventListener('click', function(){ mask.classList.remove('on'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('on'); });
+  document.getElementById('modalConfirm').addEventListener('click', function(){
+    var need = submitFields.style.display !== 'none'
+      ? document.getElementById('mName').value.trim()
+      : document.getElementById('fDesc').value.trim();
+    if(!need){ toast('请补充必填信息后再提交'); return; }
+    mask.classList.remove('on');
+    toast(submitFields.style.display !== 'none' ? '投稿已提交，请留意回复邮件' : '反馈已收到，感谢你的建议');
+  });
+
+  /* 分享 */
+  var shareMask = document.getElementById('shareMask');
+  var shareDesc = document.getElementById('shareDesc');
+  document.querySelectorAll('.js-share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var t = btn.getAttribute('data-title') || '87影院官方网站';
+      shareDesc.textContent = '分享「' + t + '」，选择一个方式，或复制链接发送。';
+      shareMask.classList.add('on');
+    });
+  });
+  document.getElementById('shareClose').addEventListener('click', function(){ shareMask.classList.remove('on'); });
+  shareMask.addEventListener('click', function(e){ if(e.target === shareMask) shareMask.classList.remove('on'); });
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var type = btn.getAttribute('data-share');
+      var name = type === 'wechat' ? '微信' : type === 'weibo' ? '微博' : 'QQ';
+      shareMask.classList.remove('on');
+      toast('已生成' + name + '分享提示');
+    });
+  });
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var link = 'https://www.example.com/';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        shareMask.classList.remove('on');
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动选择链接');
+      });
+    }else{
+      toast('当前环境不支持自动复制');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('on'); }
+    else { backTop.classList.remove('on'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.nav a, .mobile-panel a');
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(x){ x.classList.remove('active'); });
+      if(a.parentElement.classList.contains('nav')) a.classList.add('active');
+    });
+  });
+
+})();
+</script>
+</body>
+  </html>
